@@ -81,7 +81,7 @@ dependencies:
     version: 3.14.0
     repository: https://kubernetes-sigs.github.io/metrics-server/
   - name: node-problem-detector
-    version: 2.4.2
+    version: 2.4.3
     repository: oci://ghcr.io/deliveryhero/helm-charts
   - name: prometheus-adapter
     version: 5.4.2
