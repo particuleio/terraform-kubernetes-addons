@@ -54,7 +54,7 @@ dependencies:
     version: 2.21.1
     repository: https://kedacore.github.io/charts
   - name: kong
-    version: 3.4.1
+    version: 3.4.2
     repository: https://charts.konghq.com
   - name: kube-prometheus-stack
     version: 93.11.1
